@@ -1,0 +1,21 @@
+{
+  "name": "RIDEROS — Rider Earnings, Safety & Complaints",
+  "short_name": "RIDEROS",
+  "description": "Track real earnings, stay safe with SOS, check scams, and resolve complaints — built for India's delivery riders.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "lang": "en-IN",
+  "categories": ["finance", "productivity", "navigation"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
